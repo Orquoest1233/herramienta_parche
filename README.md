@@ -29,7 +29,8 @@ Below you can drag along the X or Y axes, or rotate the patch selection.
 
 - Feathered edge smoothing: Edges can be smoothed in a box or Gaussian manner.
 <img width="493" height="391" alt="image" src="https://github.com/user-attachments/assets/6f78586b-d89f-427b-94a5-33dfa20feb39" />
-<img width="224" height="527" alt="image" src="https://github.com/user-attachments/assets/fb31c0d7-70b2-42d9-848f-e6e632da2167" />
+<img width="360" height="718" alt="image" src="https://github.com/user-attachments/assets/c143cc43-e427-469c-8764-bafabaa5c34c" />
+
 
 ## Screenshots
 
