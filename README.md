@@ -34,7 +34,8 @@ Below you can drag along the X or Y axes, or rotate the patch selection.
 
 ## Screenshots
 
-<img width="581" height="529" alt="image" src="https://github.com/user-attachments/assets/cbb7608f-dec5-446d-b606-26945ac63bd8" />
+<img width="647" height="725" alt="image" src="https://github.com/user-attachments/assets/aeba2342-d3f7-4e01-afaf-8be23c40f7d3" />
+
 
 
 
